@@ -3,8 +3,8 @@
     "Author": "BabyMonitor",
     "Name": "BabyMonitor",
     "InternalName": "BabyMonitor",
-    "AssemblyVersion": "0.1.2.0",
-    "Punchline": "Diaper sessions, accidents and changes for paired ABDL couples. 18+ only.",
+    "AssemblyVersion": "0.1.3.0",
+    "Punchline": "",
     "Description": "",
     "ApplicableVersion": "any",
     "Tags": [
@@ -21,7 +21,7 @@
     "DownloadLinkInstall": "https://github.com/milesnoctis-testing/BabyMonitor/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/milesnoctis-testing/BabyMonitor/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/milesnoctis-testing/BabyMonitor/releases/latest/download/latest.zip",
-    "LastUpdate": 1797348006,
+    "LastUpdate": 1797349941,
     "RepoUrl": "https://github.com/milesnoctis-testing/BabyMonitor"
   }
 ]
