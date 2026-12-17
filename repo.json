@@ -3,7 +3,7 @@
     "Author": "BabyMonitor",
     "Name": "BabyMonitor",
     "InternalName": "BabyMonitor",
-    "AssemblyVersion": "0.1.5.1",
+    "AssemblyVersion": "0.1.5.2",
     "Punchline": "",
     "Description": "",
     "ApplicableVersion": "any",
@@ -21,7 +21,7 @@
     "DownloadLinkInstall": "https://github.com/milesnoctis-testing/BabyMonitor/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/milesnoctis-testing/BabyMonitor/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/milesnoctis-testing/BabyMonitor/releases/latest/download/latest.zip",
-    "LastUpdate": 1797458031,
+    "LastUpdate": 1797516432,
     "RepoUrl": "https://github.com/milesnoctis-testing/BabyMonitor"
   }
 ]
